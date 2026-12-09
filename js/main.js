@@ -51,19 +51,32 @@ function formatPrice(amount) {
 
 // Build a reusable product tile; product descriptions are intentionally not shown.
 function productCard(product, cartPage = false, quantity = 1) {
+    const image = `<div class="art product-image"><img src="${product.image}" alt="${product.name}" loading="lazy"></div>`;
+
+    // Cart entries place a small image beside item details; shop entries stay as product tiles.
+    if (cartPage) {
+        return `
+            <article class="product-card cart-product-card">
+                <div class="cart-line-item">
+                    ${image}
+                    <div class="cart-line-details">
+                        <h2>${product.name}</h2>
+                        <strong class="price">${formatPrice(product.price)}</strong>
+                        <div class="cart-controls">
+                            <label>Qty <input class="quantity" type="number" min="1" value="${quantity}" data-id="${product.id}" aria-label="Quantity for ${product.name}"></label>
+                            <button class="remove-item" type="button" data-id="${product.id}">Remove</button>
+                        </div>
+                    </div>
+                </div>
+            </article>`;
+    }
+
     return `
         <article class="product-card">
-            <div class="art product-image">
-                <img src="${product.image}" alt="${product.name}" loading="lazy">
-            </div>
+            ${image}
             <h2>${product.name}</h2>
             <strong class="price">${formatPrice(product.price)}</strong>
-            ${cartPage
-                ? `<div class="cart-controls">
-                    <label>Qty <input class="quantity" type="number" min="1" value="${quantity}" data-id="${product.id}" aria-label="Quantity for ${product.name}"></label>
-                    <button class="remove-item" type="button" data-id="${product.id}">Remove</button>
-                   </div>`
-                : `<button class="add-to-cart" type="button" data-id="${product.id}">Add to cart</button>`}
+            <button class="add-to-cart" type="button" data-id="${product.id}">Add to cart</button>
         </article>`;
 }
 
