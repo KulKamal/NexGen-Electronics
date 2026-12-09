@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+    <!-- Shared stylesheet and script power responsive navigation and cart actions. -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Shop | NexGen Electronics</title>
@@ -8,21 +9,38 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header><a class="logo" href="index.html">⚡ NexGen Electronics</a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <nav><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact us</a></nav>
+    <!-- Main storefront navigation, including the cart entry point. -->
+    <header>
+        <a class="logo" href="index.html">⚡ NexGen Electronics</a>
+        <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact us</a><a href="cart.html">Cart</a></nav>
     </header>
     <main>
+        <!-- Category links lead to the product lists maintained in js/main.js. -->
         <section class="page-title">
             <p class="tag">THE NEXGEN SHOP</p>
             <h1>Pick your next <span>favourite.</span></h1>
-            <p>Browse a few handy picks across sound and smart tech.</p>
+            <p>Browse smart watches, wireless headphones and Bluetooth speakers.</p>
         </section>
         <section class="cards category-cards" aria-label="Shop categories">
-            <article><div class="art blue"><span role="img" aria-label="Headphones">🎧</span></div><h2>Wireless Headphones</h2><p>Find your everyday sound.</p><a href="headphones.html">Shop headphones →</a></article>
-            <article><div class="art yellow"><span role="img" aria-label="Smart watch">⌚</span></div><h2>Smart Watches</h2><p>Keep your day on track.</p><a href="watches.html">Shop smart watches →</a></article>
-            <article><div class="art pink"><span role="img" aria-label="Speaker">🔊</span></div><h2>Bluetooth Speakers</h2><p>Bring your playlist along.</p><a href="speakers.html">Shop speakers →</a></article>
+            <article>
+                <div class="art blue"><span role="img" aria-label="Headphones">🎧</span></div>
+                <h2>Wireless Headphones</h2>
+                <a href="headphones.html">Shop headphones →</a>
+            </article>
+            <article>
+                <div class="art yellow"><span role="img" aria-label="Smart watch">⌚</span></div>
+                <h2>Smart Watches</h2>
+                <a href="watches.html">Shop smart watches →</a>
+            </article>
+            <article>
+                <div class="art pink"><span role="img" aria-label="Speaker">🔊</span></div>
+                <h2>Bluetooth Speakers</h2>
+                <a href="speakers.html">Shop speakers →</a>
+            </article>
         </section>
     </main>
-    <footer><b>NexGen Electronics</b><span>Good tech. Good days.</span><a href="contact.html">Get in touch</a></footer>
+    <!-- Shared footer links make contact information easy to find. -->
+    <footer><b>NexGen Electronics</b><span>Good tech. Good days.</span><a href="mailto:contact@nexgen.com.au">contact@nexgen.com.au</a></footer>
 </body>
 </html>

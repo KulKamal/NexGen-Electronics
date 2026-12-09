@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- The shared storefront script reads and updates this browser's saved cart. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Cart | NexGen Electronics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <!-- Shared navigation makes the cart accessible from each shop page. -->
+    <header>
+        <a class="logo" href="index.html">⚡ NexGen Electronics</a>
+        <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact us</a><a href="cart.html" aria-current="page">Cart</a></nav>
+    </header>
+    <main>
+        <!-- Product cards and totals are filled from the browser's saved cart. -->
+        <section class="page-title">
+            <p class="tag">YOUR SHOPPING CART</p>
+            <h1>Your <span>cart.</span></h1>
+            <p>Review your items and adjust quantities.</p>
+        </section>
+        <section class="cards cart-cards" data-cart aria-label="Items in your cart"></section>
+        <section class="cart-summary" aria-label="Cart total">
+            <p><strong>Total:</strong> <strong data-cart-total>$0.00</strong></p>
+            <button class="button" type="button" data-checkout>Continue to checkout</button>
+            <p class="feedback" data-cart-message aria-live="polite"></p>
+        </section>
+        <p class="back-link"><a href="shop.html">← Continue shopping</a></p>
+    </main>
+    <!-- Checkout is a front-end demo and does not process payments. -->
+    <footer><b>NexGen Electronics</b><span>Good tech. Good days.</span><a href="mailto:contact@nexgen.com.au">contact@nexgen.com.au</a></footer>
+</body>
+</html>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+    <!-- Shared styles and scripts keep the category pages consistent. -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Wireless Headphones | NexGen Electronics</title>
@@ -8,19 +9,24 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header><a class="logo" href="index.html">⚡ NexGen Electronics</a><button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-        <nav><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact us</a></nav>
+    <!-- Keep navigation links in sync across the non-home pages. -->
+    <header>
+        <a class="logo" href="index.html">⚡ NexGen Electronics</a>
+        <button class="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <nav><a href="index.html">Home</a><a href="shop.html" aria-current="page">Shop</a><a href="about.html">About us</a><a href="contact.html">Contact us</a><a href="cart.html">Cart</a></nav>
     </header>
     <main>
+        <!-- The data-products value selects this category's products from js/main.js. -->
         <section class="page-title">
             <p class="tag">THE NEXGEN SHOP</p>
-            <h1>Wireless Headphones <span>for every day.</span></h1>
-            <p>Find a comfortable pair for your playlists, calls and commutes.</p>
+            <h1>Wireless Headphones</h1>
+            <p>Browse our wireless headphone range.</p>
         </section>
-        <section class="cards shop-cards" data-products="headphones" aria-label="Wireless Headphones products"></section>
+        <section class="cards shop-cards" data-products="headphones" aria-label="Wireless headphone products"></section>
         <p class="feedback" aria-live="polite"></p>
         <p class="back-link"><a href="shop.html">← Back to all categories</a></p>
     </main>
+    <!-- Shared footer links make contact information easy to find. -->
     <footer><b>NexGen Electronics</b><span>Good tech. Good days.</span><a href="contact.html">Get in touch</a></footer>
 </body>
 </html>
