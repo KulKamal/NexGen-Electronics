@@ -193,6 +193,11 @@ h1 span {
     align-items: stretch
 }
 
+/* Cart entries use a single full-width row with an image beside item details. */
+.cart-cards {
+    grid-template-columns: 1fr
+}
+
 .product-card {
     display: flex;
     flex-direction: column;
@@ -208,18 +213,52 @@ h1 span {
 
 .product-card .art {
     width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
+    height: clamp(180px, 22vw, 240px);
     overflow: hidden;
     background: white
 }
 
+
+/* product image size  */
 .product-card .art img {
     display: block;
     width: 100%;
-    height: 100%;
+    height: 65%;
     object-fit: contain;
-    padding: 8px
+    object-position: center;
+    padding:8px;
+    
+    
+}
+
+/* Cart thumbnails sit on the left and stay smaller than category page photos. */
+.cart-cards .product-card .art {
+    width: 140px;
+    height: 140px;
+    flex: 0 0 140px
+}
+
+.cart-cards .product-card .art img {
+    padding: 4px
+}
+
+.cart-line-item {
+    display: grid;
+    grid-template-columns: 140px minmax(0, 1fr);
+    align-items: center;
+    gap: 20px
+}
+
+.cart-line-details {
+    min-width: 0
+}
+
+.cart-line-details h2 {
+    margin: 0 0 8px
+}
+
+.cart-line-details .price {
+    margin: 0
 }
 
 .product-card .price {
@@ -457,6 +496,27 @@ footer a {
     .shop-cards,
     .cart-cards {
         grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr))
+    }
+
+    .cart-cards {
+        grid-template-columns: 1fr
+    }
+
+    .cart-line-item {
+        grid-template-columns: 96px minmax(0, 1fr);
+        gap: 14px
+    }
+
+    .cart-cards .product-card .art {
+        width: 96px;
+        height: 96px;
+        flex-basis: 96px
+    }
+
+    .cart-controls {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 8px 16px
     }
 
     .page-title {

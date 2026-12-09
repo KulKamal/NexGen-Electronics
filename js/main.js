@@ -2,17 +2,23 @@
 const products = [
     // Watches
     { id: 'apple-watch-12', category: 'watches', name: 'Apple Watch Series 12 42mm Space Grey Aluminium Case GPS + Cellular Sport Band (S/M) [Navy Blue]', price: 799, image: 'includes/images/applewatch.webp' },
+
     { id: 'samsung-watch-9', category: 'watches', name: 'Samsung Galaxy Watch9 44mm (Silver)', price: 489, image: 'includes/images/samsung.webp' },
+    
     { id: 'google-pixel-watch-5', category: 'watches', name: 'Google Pixel Watch 5 41mm (Matte Black/Obsidian Active Band 2nd Gen)', price: 649, image: 'includes/images/google.webp' },
 
     // Wireless headphones
     { id: 'jbl-tune-780nc', category: 'headphones', name: 'JBL Tune 780NC Wireless Over-Ear Noise Cancelling Headphones (Black)', price: 149, image: 'includes/images/jbl.webp' },
+
     { id: 'bose-quietcomfort', category: 'headphones', name: 'Bose QuietComfort Noise Cancelling Headphones (White Smoke)', price: 299, image: 'includes/images/bose.webp' },
+
     { id: 'beats-studio-pro', category: 'headphones', name: 'Beats Studio Pro ANC Over-Ear Wireless Headphones (Sand Grey)', price: 264, image: 'includes/images/beats.webp' },
 
     // Bluetooth speakers
     { id: 'marshall-kilburn-iii', category: 'speakers', name: 'Marshall Kilburn III Portable Speaker (Black & Brass)', price: 399, image: 'includes/images/marshall.webp' },
+
     { id: 'jbl-flip-7', category: 'speakers', name: 'JBL Flip 7 Portable Waterproof Bluetooth Speaker (Blue)', price: 129, image: 'includes/images/jblflip7.webp' },
+
     { id: 'ue-wonderboom-4', category: 'speakers', name: 'Ultimate Ears Wonderboom 4 Portable Bluetooth Speaker (Active Black)', price: 129, image: 'includes/images/ultimate.webp' }
 ];
 
