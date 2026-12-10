@@ -193,3 +193,6 @@ document.addEventListener('DOMContentLoaded', () => {
     setupCartPage();
     setupContactForm();
 });
+
+
+document.getElementById("year").textContent = new Date().getFullYear();
